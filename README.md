@@ -1,5 +1,7 @@
 # ABWatcher MCP server
 
+[![ABWatcher MCP connector](https://glama.ai/mcp/connectors/com.abwatcher/abwatcher/badges/score.svg)](https://glama.ai/mcp/connectors/com.abwatcher/abwatcher)
+
 Ask your AI agent what any of 1,000+ high-converting brands is A/B testing, which testing tools they run, and which conversion plays they use.
 
 [ABWatcher](https://www.abwatcher.com/?utm_source=github&utm_medium=agent&utm_campaign=sf-agent-abwatcher-github) watches the public pages of 1,000+ brands, catches the A/B tests they run, and explains each one: what changed, the likely hypothesis and a takeaway. This is ABWatcher as a hosted MCP server, so Claude Code, Cursor, Codex and any MCP client can search that data. There is nothing to install.
