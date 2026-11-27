@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.abwatcher/abwatcher",
+  "title": "ABWatcher",
+  "description": "What 1,000+ brands are A/B testing, the testing tools they run and their conversion plays.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.abwatcher.com/docs/api",
+  "repository": {
+    "url": "https://github.com/karamanbk/abwatcher-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.abwatcher.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <your ABWatcher API key>. Create one in ABWatcher, Settings, API keys.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
